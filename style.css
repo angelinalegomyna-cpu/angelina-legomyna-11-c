@@ -1,0 +1,260 @@
+/* ============================
+   Шрифти та базові стилі
+============================ */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background: linear-gradient(120deg, #f8f4ff, #fdf6f0, #eef7f6);
+    color: #444;
+}
+
+/* ============================
+   Заголовки
+============================ */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: italic;
+    color: #6a5f8c;
+    margin-bottom: 20px;
+    margin-top: 40px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #7c6fa5;
+}
+
+/* ============================
+   Меню
+============================ */
+.menu {
+    list-style: none;
+    padding: 10px 20px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #e4d8fc;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    position: relative;
+    z-index: 1000;
+}
+
+.menu li {
+    position: relative;
+    z-index: 1000;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #d9cbf7;
+    color: #3d2c81;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background: #b8a6f3;
+    transform: translateY(-3px);
+}
+
+/* ============================
+   Випадаюче меню вертикально
+============================ */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #e9dff8;
+    padding: 10px 0;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    min-width: 180px;
+    z-index: 9999;  /* поверх всіх елементів */
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+.submenu li {
+    display: block;
+    margin: 5px 0;
+}
+
+.submenu a {
+    display: block;
+    padding: 10px 20px;
+    border-radius: 15px;
+    background: #cfc3f4;
+    color: #3d2c81;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.submenu a:hover {
+    background: #a89ef7;
+    transform: translateX(5px);
+}
+
+/* ============================
+   Hero-блок
+============================ */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg, #f3e9ff, #f7f4ff);
+    animation: fade 1.5s;
+}
+
+.hero h2 {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ============================
+   Секції та контент
+============================ */
+section {
+    padding: 50px 20px;
+    text-align: center;
+    animation: fadeUp 1s ease;
+    position: relative;
+}
+
+/* абзаци та блоки тексту */
+p {
+    background: rgba(255,255,255,0.7);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    max-width: 700px;
+    margin: 20px auto;
+    transition: transform 0.3s;
+}
+
+p:hover {
+    transform: scale(1.02);
+}
+
+/* списки */
+ul {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    max-width: 600px;
+    margin: auto;
+}
+
+ul li {
+    margin: 10px 0;
+    position: relative;
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #c6b7f5;
+}
+
+/* ============================
+   Картки номерів
+============================ */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    width: 300px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.4s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.card p {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+/* ============================
+   Footer
+============================ */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee6ff;
+    margin-top: 40px;
+}
+
+/* ============================
+   Анімації
+============================ */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
